@@ -1,16 +1,16 @@
 === GitHub Trending AI Projects ===
-Date: 2026-12-06 16:46
+Date: 2026-12-07 17:43
 
 --- Trending Repositories (ML/AI) ---
-1. **rasbt/LLMs-from-scratch** ⭐109611  
+1. **rasbt/LLMs-from-scratch** ⭐109663  
    Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/LLMs-from-scratch
 
-2. **rohitg00/ai-engineering-from-scratch** ⭐81768  
+2. **rohitg00/ai-engineering-from-scratch** ⭐81888  
    Learn AI Engineering! Learn it. Build it. Ship it for others.
    🔗 https://github.com/rohitg00/ai-engineering-from-scratch
 
-3. **huggingface/datasets** ⭐22219  
+3. **huggingface/datasets** ⭐22226  
    🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools
    🔗 https://github.com/huggingface/datasets
 
@@ -18,19 +18,19 @@ Date: 2026-12-06 16:46
    TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.
    🔗 https://github.com/tensorzero/tensorzero
 
-5. **ashishps1/learn-ai-engineering** ⭐6273  
+5. **ashishps1/learn-ai-engineering** ⭐6277  
    Learn AI and LLMs from scratch using free resources
    🔗 https://github.com/ashishps1/learn-ai-engineering
 
-6. **rasbt/reasoning-from-scratch** ⭐6195  
+6. **rasbt/reasoning-from-scratch** ⭐6199  
    Implement a reasoning LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/reasoning-from-scratch
 
-7. **zenml-io/zenml** ⭐5647  
+7. **zenml-io/zenml** ⭐5649  
    ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io.
    🔗 https://github.com/zenml-io/zenml
 
-8. **changyeyu/LLM-RL-Visualized** ⭐5067  
+8. **changyeyu/LLM-RL-Visualized** ⭐5068  
    🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+  LLM/RL Algorithm Maps ）
    🔗 https://github.com/changyeyu/LLM-RL-Visualized
 
@@ -44,46 +44,46 @@ Date: 2026-12-06 16:46
 
 
 --- Latest AI Releases ---
-1. **matinjiri/blockchain-ai-support** ⭐0  
-   Updated: 2026-12-04
-   An AI-powered blockchain support agent combining local LLMs, deterministic Python tools, and Web3.py to investigate Ethereum transactions, diagnose failures, and deliver evidence-based responses with a focus on reliability, security, and AI evaluation.
-   🔗 https://github.com/matinjiri/blockchain-ai-support
+1. **FreshFeel1ng/offer-helper** ⭐2  
+   Updated: 2026-12-07
+   AI 求职自动化工作台：搜索 / 筛选 / 批量投递、AI 接管聊天、面试辅助；模型、向量化、文档解析均支持多提供商与自定义，数据与密钥只存本地。
+   🔗 https://github.com/FreshFeel1ng/offer-helper
 
-2. **NousResearch/hermes-agent** ⭐268633  
-   Updated: 2026-12-06
-   The agent that grows with you
-   🔗 https://github.com/NousResearch/hermes-agent
+2. **Odom33/windsurf-editor-ai-portable** ⭐0  
+   Updated: 2026-12-07
+   Windsurf Editor (v2.7.3) — Standalone Windows 10/11 (x64) portable distribution, runtime environment, and configuration suite. Tags: windsurf editor ai, windsurf editor ai portable, windsurf editor ai v2.7.3, windsurf editor ai windows 11
+   🔗 https://github.com/Odom33/windsurf-editor-ai-portable
 
-3. **SanHsien/voxprose** ⭐0  
-   Updated: 2026-11-07
-   Windows 本機優先的語音輸入：Whisper 辨識、AI 改寫、翻譯與自訂工作流程，衍生自 VoiceType4TW｜Windows local-first voice typing with Whisper, AI rewriting, translation and custom workflows. A fork derived from VoiceType4TW.
-   🔗 https://github.com/SanHsien/voxprose
+3. **totalwindupflightsystems/gitreins** ⭐1  
+   Updated: 2026-11-12
+   Git-native AI agent co-harness — MCP server, static guards, and agentic evaluator for LLM-assisted coding
+   🔗 https://github.com/totalwindupflightsystems/gitreins
 
-4. **noity0/hemomemo-ai** ⭐1  
-   Updated: 2026-11-18
-   Hemomemo AI - 100% local offline AI with its OWN brain (pure-NumPy 2-layer LSTM, 50M params). NOT an LLM app, NO external model, NO AI-API, NO cloud. Three works: Text chat, Coding AI, and a Game-Agent Minecraft bot-player. Windows 7-11 Pro. By HMHS.
-   🔗 https://github.com/noity0/hemomemo-ai
+4. **shobanjatoth/FinSight-AI-End-to-End-Financial-LLM-Fine-Tuning-and-Deployment-Pipeline** ⭐0  
+   Updated: 2026-12-07
+   None
+   🔗 https://github.com/shobanjatoth/FinSight-AI-End-to-End-Financial-LLM-Fine-Tuning-and-Deployment-Pipeline
 
-5. **SaiAnumula/local-ai-assistant** ⭐0  
-   Updated: 2026-11-07
-   Self-hosted AI assistant on a 16 GB GPU: Hermes agent + Ollama, with model benchmarks, a tool-reliability test suite, and memory-aware tuning for 24 GB RAM.
-   🔗 https://github.com/SaiAnumula/local-ai-assistant
+5. **fwmach/ai-portfolio** ⭐0  
+   Updated: 2026-12-07
+   Applied AI projects for investment research and governance (Python, LLM APIs)
+   🔗 https://github.com/fwmach/ai-portfolio
 
 
 --- Hot LLM Projects ---
-1. **vllm-project/vllm** ⭐98292  
+1. **vllm-project/vllm** ⭐98370  
    A high-throughput and memory-efficient inference and serving engine for LLMs
    🔗 https://github.com/vllm-project/vllm
 
-2. **BlinkDL/RWKV-LM** ⭐14797  
+2. **BlinkDL/RWKV-LM** ⭐14800  
    RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.
    🔗 https://github.com/BlinkDL/RWKV-LM
 
-3. **bigscience-workshop/petals** ⭐10740  
+3. **bigscience-workshop/petals** ⭐10742  
    🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
    🔗 https://github.com/bigscience-workshop/petals
 
-4. **poloclub/transformer-explainer** ⭐9265  
+4. **poloclub/transformer-explainer** ⭐9266  
    Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
    🔗 https://github.com/poloclub/transformer-explainer
 
