@@ -1,12 +1,12 @@
 === GitHub Trending AI Projects ===
-Date: 2026-12-09 20:38
+Date: 2026-12-10 23:18
 
 --- Trending Repositories (ML/AI) ---
-1. **rasbt/LLMs-from-scratch** ⭐109754  
+1. **rasbt/LLMs-from-scratch** ⭐109792  
    Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/LLMs-from-scratch
 
-2. **rohitg00/ai-engineering-from-scratch** ⭐82753  
+2. **rohitg00/ai-engineering-from-scratch** ⭐82909  
    Learn AI Engineering! Learn it. Build it. Ship it for others.
    🔗 https://github.com/rohitg00/ai-engineering-from-scratch
 
@@ -22,15 +22,15 @@ Date: 2026-12-09 20:38
    Learn AI and LLMs from scratch using free resources
    🔗 https://github.com/ashishps1/learn-ai-engineering
 
-6. **rasbt/reasoning-from-scratch** ⭐6211  
+6. **rasbt/reasoning-from-scratch** ⭐6216  
    Implement a reasoning LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/reasoning-from-scratch
 
-7. **zenml-io/zenml** ⭐5663  
+7. **zenml-io/zenml** ⭐5665  
    ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io.
    🔗 https://github.com/zenml-io/zenml
 
-8. **changyeyu/LLM-RL-Visualized** ⭐5072  
+8. **changyeyu/LLM-RL-Visualized** ⭐5073  
    🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+  LLM/RL Algorithm Maps ）
    🔗 https://github.com/changyeyu/LLM-RL-Visualized
 
@@ -44,46 +44,46 @@ Date: 2026-12-09 20:38
 
 
 --- Latest AI Releases ---
-1. **unslothai/unsloth** ⭐82692  
-   Updated: 2026-12-09
-   Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-   🔗 https://github.com/unslothai/unsloth
+1. **imadk07/antumbra** ⭐0  
+   Updated: 2026-12-10
+   Code coverage for AI agents: what share of your agent's production behaviour your eval suite actually tests.
+   🔗 https://github.com/imadk07/antumbra
 
-2. **Michalkassa/agenteval** ⭐0  
-   Updated: 2026-12-06
-   Framework for evaluating any AI agent on task success, honesty, safety and human control, using repeatable YAML tests, LLM judges and blind human review.
-   🔗 https://github.com/Michalkassa/agenteval
+2. **awitt1986/annalyseos-mgccc** ⭐0  
+   Updated: 2026-11-28
+   AnnalyseOS: a private local AI continuity assistant for MGCCC students, combining my ML, SQL, data viz, LLM lab, security and web builds.
+   🔗 https://github.com/awitt1986/annalyseos-mgccc
 
-3. **ABHISHEKJANAGAL/AI-Research-Agent** ⭐0  
-   Updated: 2026-12-09
-   An AI-powered research agent built using Groq LLM and Tavily API, featuring intelligent tool calling, real-time web search, and mathematical calculations through an automated agent loop.
-   🔗 https://github.com/ABHISHEKJANAGAL/AI-Research-Agent
+3. **marcoslozina/migrate-guard** ⭐0  
+   Updated: 2026-11-29
+   Behavior parity testing for legacy rewrites: response AND database.
+   🔗 https://github.com/marcoslozina/migrate-guard
 
-4. **tymeline-ai/tymeline** ⭐0  
+4. **chen-aigc/manju-pipeline** ⭐4  
    Updated: 2026-12-08
-   Portable persistent memory for AI agents - an open Markdown memory format with a self-hostable server, MCP and SDK
-   🔗 https://github.com/tymeline-ai/tymeline
+   AI 漫剧自动化生产平台：剧本 → 分镜 → 出图 → 视频 → 配音 → 素材包交付（插件化 54 个实现 / 617 测试）
+   🔗 https://github.com/chen-aigc/manju-pipeline
 
-5. **vstorm-co/agenticos** ⭐1002  
-   Updated: 2026-12-09
-   Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.
-   🔗 https://github.com/vstorm-co/agenticos
+5. **use-agent-os/agent-os** ⭐84  
+   Updated: 2026-12-10
+   The AI agent that trades for you. Open-source and local-first: onchain swaps, bridges, DCA, and stop-losses, with your keys on your machine.
+   🔗 https://github.com/use-agent-os/agent-os
 
 
 --- Hot LLM Projects ---
-1. **vllm-project/vllm** ⭐98551  
+1. **vllm-project/vllm** ⭐98602  
    A high-throughput and memory-efficient inference and serving engine for LLMs
    🔗 https://github.com/vllm-project/vllm
 
-2. **BlinkDL/RWKV-LM** ⭐14804  
+2. **BlinkDL/RWKV-LM** ⭐14808  
    RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.
    🔗 https://github.com/BlinkDL/RWKV-LM
 
-3. **bigscience-workshop/petals** ⭐10748  
+3. **bigscience-workshop/petals** ⭐10747  
    🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
    🔗 https://github.com/bigscience-workshop/petals
 
-4. **poloclub/transformer-explainer** ⭐9277  
+4. **poloclub/transformer-explainer** ⭐9281  
    Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
    🔗 https://github.com/poloclub/transformer-explainer
 
