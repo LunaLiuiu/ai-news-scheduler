@@ -1,28 +1,28 @@
 === GitHub Trending AI Projects ===
-Date: 2026-12-10 23:18
+Date: 2026-12-12 00:18
 
 --- Trending Repositories (ML/AI) ---
-1. **rasbt/LLMs-from-scratch** ⭐109792  
+1. **rasbt/LLMs-from-scratch** ⭐109843  
    Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/LLMs-from-scratch
 
-2. **rohitg00/ai-engineering-from-scratch** ⭐82909  
+2. **rohitg00/ai-engineering-from-scratch** ⭐83038  
    Learn AI Engineering! Learn it. Build it. Ship it for others.
    🔗 https://github.com/rohitg00/ai-engineering-from-scratch
 
-3. **huggingface/datasets** ⭐22233  
+3. **huggingface/datasets** ⭐22236  
    🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools
    🔗 https://github.com/huggingface/datasets
 
-4. **tensorzero/tensorzero** ⭐11703  
+4. **tensorzero/tensorzero** ⭐11704  
    TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.
    🔗 https://github.com/tensorzero/tensorzero
 
-5. **ashishps1/learn-ai-engineering** ⭐6278  
+5. **ashishps1/learn-ai-engineering** ⭐6281  
    Learn AI and LLMs from scratch using free resources
    🔗 https://github.com/ashishps1/learn-ai-engineering
 
-6. **rasbt/reasoning-from-scratch** ⭐6216  
+6. **rasbt/reasoning-from-scratch** ⭐6220  
    Implement a reasoning LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/reasoning-from-scratch
 
@@ -30,11 +30,11 @@ Date: 2026-12-10 23:18
    ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io.
    🔗 https://github.com/zenml-io/zenml
 
-8. **changyeyu/LLM-RL-Visualized** ⭐5073  
+8. **changyeyu/LLM-RL-Visualized** ⭐5074  
    🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+  LLM/RL Algorithm Maps ）
    🔗 https://github.com/changyeyu/LLM-RL-Visualized
 
-9. **truefoundry/cognita** ⭐4410  
+9. **truefoundry/cognita** ⭐4409  
    RAG (Retrieval Augmented Generation) Framework for building modular, open source applications for production by TrueFoundry 
    🔗 https://github.com/truefoundry/cognita
 
@@ -44,46 +44,46 @@ Date: 2026-12-10 23:18
 
 
 --- Latest AI Releases ---
-1. **imadk07/antumbra** ⭐0  
+1. **pvtharsh/OmniQuery** ⭐0  
+   Updated: 2026-12-11
+   An AI-powered Natural Language to SQL application that allows users to interact with datasets using English, Hindi, and Hinglish. It uses RAG and Large Language Models (LLMs) to understand user queries, generate SQL statements, execute them, and display results along with the generated SQL query.
+   🔗 https://github.com/pvtharsh/OmniQuery
+
+2. **yoonmt/CarMate-AI** ⭐0  
+   Updated: 2026-12-11
+   LLM 및 이미지 분석 기반 자동차 경고등·매뉴얼 지원 서비스
+   🔗 https://github.com/yoonmt/CarMate-AI
+
+3. **akashp2002/careerpilot_ai** ⭐0  
+   Updated: 2026-12-04
+   Multi-agent AI job matching platform that transforms resumes into personalized job recommendations through MCP-powered job discovery, LLM-based job analysis, semantic skill matching, explainable ranking, and human-in-the-loop refinement. Built with LangGraph, FastAPI, and PostgreSQL.
+   🔗 https://github.com/akashp2002/careerpilot_ai
+
+4. **shanvii18/HireIQ** ⭐0  
    Updated: 2026-12-10
-   Code coverage for AI agents: what share of your agent's production behaviour your eval suite actually tests.
-   🔗 https://github.com/imadk07/antumbra
+   AI placement-readiness engine: ATS score, resume vs JD match, skill gaps and interview questions.
+   🔗 https://github.com/shanvii18/HireIQ
 
-2. **awitt1986/annalyseos-mgccc** ⭐0  
-   Updated: 2026-11-28
-   AnnalyseOS: a private local AI continuity assistant for MGCCC students, combining my ML, SQL, data viz, LLM lab, security and web builds.
-   🔗 https://github.com/awitt1986/annalyseos-mgccc
-
-3. **marcoslozina/migrate-guard** ⭐0  
-   Updated: 2026-11-29
-   Behavior parity testing for legacy rewrites: response AND database.
-   🔗 https://github.com/marcoslozina/migrate-guard
-
-4. **chen-aigc/manju-pipeline** ⭐4  
-   Updated: 2026-12-08
-   AI 漫剧自动化生产平台：剧本 → 分镜 → 出图 → 视频 → 配音 → 素材包交付（插件化 54 个实现 / 617 测试）
-   🔗 https://github.com/chen-aigc/manju-pipeline
-
-5. **use-agent-os/agent-os** ⭐84  
-   Updated: 2026-12-10
-   The AI agent that trades for you. Open-source and local-first: onchain swaps, bridges, DCA, and stop-losses, with your keys on your machine.
-   🔗 https://github.com/use-agent-os/agent-os
+5. **devcristianlopez/lemoria-agents** ⭐17  
+   Updated: 2026-12-07
+   Agentes, skills e instalador para la memoria de Lemoria (OpenCode + MCP)
+   🔗 https://github.com/devcristianlopez/lemoria-agents
 
 
 --- Hot LLM Projects ---
-1. **vllm-project/vllm** ⭐98602  
+1. **vllm-project/vllm** ⭐98667  
    A high-throughput and memory-efficient inference and serving engine for LLMs
    🔗 https://github.com/vllm-project/vllm
 
-2. **BlinkDL/RWKV-LM** ⭐14808  
+2. **BlinkDL/RWKV-LM** ⭐14807  
    RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.
    🔗 https://github.com/BlinkDL/RWKV-LM
 
-3. **bigscience-workshop/petals** ⭐10747  
+3. **bigscience-workshop/petals** ⭐10750  
    🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
    🔗 https://github.com/bigscience-workshop/petals
 
-4. **poloclub/transformer-explainer** ⭐9281  
+4. **poloclub/transformer-explainer** ⭐9283  
    Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
    🔗 https://github.com/poloclub/transformer-explainer
 
