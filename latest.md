@@ -1,36 +1,36 @@
 === GitHub Trending AI Projects ===
-Date: 2026-12-18 14:28
+Date: 2026-12-19 14:05
 
 --- Trending Repositories (ML/AI) ---
-1. **rasbt/LLMs-from-scratch** ⭐110140  
+1. **rasbt/LLMs-from-scratch** ⭐110182  
    Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/LLMs-from-scratch
 
-2. **rohitg00/ai-engineering-from-scratch** ⭐83507  
+2. **rohitg00/ai-engineering-from-scratch** ⭐83616  
    Learn AI Engineering! Learn it. Build it. Ship it for others.
    🔗 https://github.com/rohitg00/ai-engineering-from-scratch
 
-3. **huggingface/datasets** ⭐22265  
+3. **huggingface/datasets** ⭐22263  
    🤗 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools
    🔗 https://github.com/huggingface/datasets
 
-4. **tensorzero/tensorzero** ⭐11701  
+4. **tensorzero/tensorzero** ⭐11702  
    TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.
    🔗 https://github.com/tensorzero/tensorzero
 
-5. **ashishps1/learn-ai-engineering** ⭐6291  
+5. **ashishps1/learn-ai-engineering** ⭐6296  
    https://algomaster.io/learn/ai-engineering/course-roadmap
    🔗 https://github.com/ashishps1/learn-ai-engineering
 
-6. **rasbt/reasoning-from-scratch** ⭐6242  
+6. **rasbt/reasoning-from-scratch** ⭐6247  
    Implement a reasoning LLM in PyTorch from scratch, step by step
    🔗 https://github.com/rasbt/reasoning-from-scratch
 
-7. **zenml-io/zenml** ⭐5671  
+7. **zenml-io/zenml** ⭐5670  
    ZenML 🙏: One AI Platform from Pipelines to Agents. https://zenml.io.
    🔗 https://github.com/zenml-io/zenml
 
-8. **changyeyu/LLM-RL-Visualized** ⭐5083  
+8. **changyeyu/LLM-RL-Visualized** ⭐5086  
    🌟100+ 原创 LLM / RL 原理图📚，《大模型算法》作者巨献！💥（100+  LLM/RL Algorithm Maps ）
    🔗 https://github.com/changyeyu/LLM-RL-Visualized
 
@@ -44,25 +44,25 @@ Date: 2026-12-18 14:28
 
 
 --- Latest AI Releases ---
-1. **sunilprasad12/ba_requirements_analysis_agent** ⭐0  
-   Updated: 2026-12-18
-   AI Powered Business Requirements Analysis Agent using Python and local Ollama LLMs.
-   🔗 https://github.com/sunilprasad12/ba_requirements_analysis_agent
+1. **rayassassin/ai-radix** ⭐0  
+   Updated: 2026-11-12
+   大模型价格、能力与上线全景看板 | LLM model directory with realtime data from OpenRouter
+   🔗 https://github.com/rayassassin/ai-radix
 
-2. **BerriAI/litellm** ⭐65256  
-   Updated: 2026-12-18
-   The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]
-   🔗 https://github.com/BerriAI/litellm
+2. **Aswansyed97/ai-augmented-soc** ⭐0  
+   Updated: 2026-12-19
+   AI-Augmented SOC: Active Directory attack detection with an LLM auto-triage pipeline (Splunk + Ollama), mapped to MITRE ATT&CK
+   🔗 https://github.com/Aswansyed97/ai-augmented-soc
 
-3. **NousResearch/hermes-agent** ⭐274012  
-   Updated: 2026-12-18
+3. **NousResearch/hermes-agent** ⭐274341  
+   Updated: 2026-12-19
    The agent that grows with you
    🔗 https://github.com/NousResearch/hermes-agent
 
-4. **H-Major/CurioTree** ⭐1  
-   Updated: 2026-12-17
-   驱动本地 Agent 的非线性 AI 工作台 ——  Non-linear AI Workbench Driving Local Agents
-   🔗 https://github.com/H-Major/CurioTree
+4. **ajaysurya1221/agent-reliability-ci** ⭐3  
+   Updated: 2026-12-19
+   ARCI tests AI agents for regressions in CI. Compare saved LLM evals task by task, or run paired tests on prompt, model and tool changes. Open source, with a Python CLI and GitHub Action.
+   🔗 https://github.com/ajaysurya1221/agent-reliability-ci
 
 5. **DeepingSeek/awesome-gen-ai-copilot** ⭐1  
    Updated: 2026-12-17
@@ -71,7 +71,7 @@ Date: 2026-12-18 14:28
 
 
 --- Hot LLM Projects ---
-1. **vllm-project/vllm** ⭐99064  
+1. **vllm-project/vllm** ⭐99123  
    A high-throughput and memory-efficient inference and serving engine for LLMs
    🔗 https://github.com/vllm-project/vllm
 
@@ -79,11 +79,11 @@ Date: 2026-12-18 14:28
    RWKV (pronounced RwaKuv) is an RNN with great LLM performance, which can also be directly trained like a GPT transformer (parallelizable). We are at RWKV-7 "Goose". So it's combining the best of RNN and transformer - great performance, linear time, constant space (no kv-cache), fast training, infinite ctx_len, and free sentence embedding.
    🔗 https://github.com/BlinkDL/RWKV-LM
 
-3. **bigscience-workshop/petals** ⭐10750  
+3. **bigscience-workshop/petals** ⭐10753  
    🌸 Run LLMs at home, BitTorrent-style. Fine-tuning and inference up to 10x faster than offloading
    🔗 https://github.com/bigscience-workshop/petals
 
-4. **poloclub/transformer-explainer** ⭐9303  
+4. **poloclub/transformer-explainer** ⭐9306  
    Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
    🔗 https://github.com/poloclub/transformer-explainer
 
